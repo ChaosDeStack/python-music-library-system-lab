@@ -143,4 +143,11 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+## Music Library System
+
+The `Song` class stores a song's name, artist and genre. It also tracks the total song count, unique artists and genres, and the number of songs per artist and genre.
+
+Run tests: `pytest lib/testing/song_test.py`
+
+![Tests passing](screenshot.png)
 
